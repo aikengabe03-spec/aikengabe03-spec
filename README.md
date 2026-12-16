@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![Aiken Gabe](/foto/gue%20nih!.png)
+
 <!--
 **aikengabe03-spec/aikengabe03-spec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +16,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+- 🔭 I’m currently looking for **Internship** 😊
+- 🌱 I’m currently learning [Flutter](https://flutter.dev/) 
